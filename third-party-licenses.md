@@ -2289,8 +2289,8 @@ SOFTWARE.
 
 The following npm packages may be included in this product:
 
- - react-router-dom@7.14.2
- - react-router@7.14.2
+ - react-router-dom@7.18.8
+ - react-router@7.18.8
 
 These packages each contain the following license:
 
@@ -2663,7 +2663,7 @@ SOFTWARE.
 
 The following npm package may be included in this product:
 
- - set-cookie-parser@2.7.2
+ - set-cookie-parser@2.7.3
 
 This package contains the following license:
 
