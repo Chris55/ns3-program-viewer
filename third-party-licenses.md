@@ -2209,7 +2209,7 @@ SOFTWARE.
 
 The following npm package may be included in this product:
 
- - react-toastify@11.1.0
+ - react-toastify@11.2.0
 
 This package contains the following license:
 
