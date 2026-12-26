@@ -2423,13 +2423,13 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 The following npm package may be included in this product:
 
- - bootstrap@5.3.8
+ - bootstrap@5.3.9
 
 This package contains the following license:
 
 The MIT License (MIT)
 
-Copyright (c) 2011-2025 The Bootstrap Authors
+Copyright (c) 2011-2026 The Bootstrap Authors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
