@@ -36,7 +36,7 @@
         "react-toastify": "^11.2.0",
         "uuid": "^14.0.3"
     },
-    "description": "The unofficial Nord Stage 2/2EX/3 Program viewer tool.",
+    "description": "The unofficial Nord Stage 2/2EX/3 Program viewer tool",
     "devDependencies": {
         "@testing-library/jest-dom": "^6.10.0",
         "@testing-library/react": "^16.3.3",
