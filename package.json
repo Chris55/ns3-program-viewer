@@ -84,8 +84,9 @@
     "overrides": {
         "braces": ">=3.0.3",
         "glob": "^14.0.6",
-        "lodash": ">=4.17.21",
         "json5": ">=1.0.2",
+        "lodash": ">=4.17.21",
+        "minimatch": "^11.0.10",
         "tar": ">=7.5.7"
     },
     "prettier": {},
@@ -102,5 +103,5 @@
         "test": "node test/test-builder && node --experimental-vm-modules ./node_modules/.bin/jest --coverage && coverage-badge-creator"
     },
     "type": "module",
-    "version": "1.9.0"
+    "version": "1.10.0"
 }
