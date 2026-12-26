@@ -2257,9 +2257,9 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 The following npm packages may be included in this product:
 
- - react-dom@19.2.5
- - react@19.2.5
- - scheduler@0.27.0
+ - react-dom@19.3.1
+ - react@19.3.1
+ - scheduler@0.28.0
  - use-sync-external-store@1.6.0
 
 These packages each contain the following license:
