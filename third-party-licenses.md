@@ -2404,7 +2404,7 @@ SOFTWARE.
 
 The following npm package may be included in this product:
 
- - uuid@14.0.0
+ - uuid@14.0.3
 
 This package contains the following license:
 

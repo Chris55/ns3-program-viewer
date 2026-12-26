@@ -34,7 +34,7 @@
         "react-router-dom": "^7.18.8",
         "react-splitter-layout": "^4.0.0",
         "react-toastify": "^11.2.0",
-        "uuid": "^14.0.0"
+        "uuid": "^14.0.3"
     },
     "description": "The unofficial Nord Stage 2/2EX/3 Program viewer tool.",
     "devDependencies": {
