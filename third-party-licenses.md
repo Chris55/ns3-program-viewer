@@ -562,7 +562,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 The following npm package may be included in this product:
 
- - @zip.js/zip.js@2.8.26
+ - @zip.js/zip.js@2.29.0
 
 This package contains the following license:
 

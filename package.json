@@ -15,7 +15,7 @@
     "dependencies": {
         "@react-hook/window-size": "^3.1.1",
         "@reduxjs/toolkit": "^2.9.2",
-        "@zip.js/zip.js": "^2.8.26",
+        "@zip.js/zip.js": "^2.29.0",
         "ag-grid-community": "^35.2.1",
         "ag-grid-react": "^35.2.1",
         "bootstrap": "^5.3.8",
