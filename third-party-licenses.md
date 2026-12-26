@@ -2322,9 +2322,10 @@ SOFTWARE.
 
 The following npm packages may be included in this product:
 
- - ag-charts-types@13.2.1
- - ag-grid-community@35.2.1
- - ag-grid-react@35.2.1
+ - ag-charts-types@15.0.0
+ - ag-grid-community@37.0.0
+ - ag-grid-react@37.0.0
+ - ag-stack@37.0.0
 
 These packages each contain the following license:
 
