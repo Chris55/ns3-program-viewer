@@ -18,7 +18,7 @@ import {
     toggleShowManager,
 } from "./features/nord/nord-slice-reducer";
 import { Dropdown, Form, ProgressBar, Stack } from "react-bootstrap";
-import SplitterLayout from "react-splitter-layout";
+import SplitterLayoutImport from "react-splitter-layout";
 import "react-splitter-layout/lib/index.css";
 import { buildExportCsv } from "./export/export-csv";
 import cx from "classnames";
@@ -28,6 +28,9 @@ import { ExportDialog } from "./export/ExportDialog";
 import { useWindowSize } from "@react-hook/window-size";
 import NordDevice from "./nord/nord-device";
 import NordManager from "./nord/nord-manager.jsx";
+
+const SplitterLayout = SplitterLayoutImport.default || SplitterLayoutImport;
+
 // noinspection JSCheckFunctionSignatures
 //const NordManager = React.lazy(() => import("./nord/nord-manager"));
 
