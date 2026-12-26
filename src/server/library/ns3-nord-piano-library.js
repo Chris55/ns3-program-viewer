@@ -3896,6 +3896,19 @@ const ns3NordPianoLibrary = new Map([
             acoustics: { stringsRes: false, softRelease: true, pedalNoise: false },
         },
     ],
+    [
+        0x6421f8e1,
+        {
+            name: "Celesta",
+            info: "Schiedm 5 octaves",
+            version: "6.0",
+            category: "None",
+            size: 26970432,
+            filename: "Celesta  6.0",
+            ext: "npno",
+            acoustics: { stringsRes: false, softRelease: false, pedalNoise: false },
+        },
+    ],
 
     // https://www.norduserforum.com/nord-user-samples-nsmp-samples-f14/gospel-keys-npno-t15312.html
     // Gospel Keys
