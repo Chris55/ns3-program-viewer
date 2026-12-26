@@ -83,6 +83,7 @@
     "name": "ns3-program-viewer",
     "overrides": {
         "braces": ">=3.0.3",
+        "glob": "^14.0.6",
         "lodash": ">=4.17.21",
         "json5": ">=1.0.2",
         "tar": ">=7.5.7"
